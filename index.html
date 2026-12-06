@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f4f6ef">
+<title>Smit AI · Kubic Systems</title>
+<link rel="icon" href="./static/smit-mark.png">
+<link rel="stylesheet" href="./static/chat.css">
+<script src="./static/chat.js" defer></script>
+<script src="./static/image-chat.js" defer></script>
+</head>
+<body>
+<aside id="sidebar" aria-label="Sohbetler">
+  <div class="brand"><img class="smit-brand-mark" src="./static/smit-mark.png" alt=""><span>Smit AI</span></div>
+  <button id="new" class="new"><svg aria-hidden="true"><use href="./static/icons.svg#plus"/></svg>Yeni sohbet<kbd>Alt N</kbd></button>
+  <h2>Sohbet geçmişi</h2>
+  <div id="history"></div>
+  <footer><button id="kubic-toggle" type="button" aria-label="Geliştirici adını değiştir"><img class="kubic" src="./static/kubic-systems.png" width="31" height="31" alt=""></button><span><strong id="developer-name">Kubic Systems</strong><br>tarafından geliştirildi</span></footer>
+</aside>
+<main>
+  <header><button id="menu" class="icon" title="Sohbet menüsü" aria-label="Sohbet menüsü" aria-controls="sidebar"><svg aria-hidden="true"><use href="./static/icons.svg#panel"/></svg></button><span id="heading">Yeni sohbet</span></header>
+  <div id="scroll">
+    <section id="welcome">
+      <h1>Neyi merak ediyorsun?</h1>
+      <div class="examples">
+        <button data-example="Bir fikri geliştirmeme yardım et."><svg aria-hidden="true"><use href="./static/icons.svg#idea"/></svg>Fikir geliştir</button>
+        <button data-example="Kısa ve samimi bir e-posta yazmama yardım et."><svg aria-hidden="true"><use href="./static/icons.svg#pen"/></svg>Bir metin yaz</button>
+        <button data-example="/websearch "><svg aria-hidden="true"><use href="./static/icons.svg#globe"/></svg>Web’de ara</button>
+      </div>
+    </section>
+    <section id="thread" aria-label="Sohbet mesajları" hidden></section>
+  </div>
+  <div class="dock">
+    <div id="notice" role="status" hidden></div>
+    <form id="composer">
+      <textarea id="message" rows="2" maxlength="12000" aria-label="Mesaj" placeholder="Smit’e bir mesaj yaz…"></textarea>
+      <div class="toolbar">
+        <button id="web" type="button" aria-pressed="false"><svg aria-hidden="true"><use href="./static/icons.svg#globe"/></svg>Web ara</button>
+        <button id="image-mode" type="button" aria-pressed="false"><svg aria-hidden="true"><use href="./static/icons.svg#picture"/></svg>Görsel</button>
+        <span id="model" class="composer-model">GPT-OSS 120B</span>
+        <span class="composer-model image-model">FLUX.1 Schnell</span>
+        <button id="send" type="submit" aria-label="Gönder" title="Gönder" disabled><svg aria-hidden="true"><use href="./static/icons.svg#arrow"/></svg></button>
+      </div>
+    </form>
+    <p id="image-hint" class="hint" hidden><code>/gorsel</code> ile bir görsel oluştur</p>
+  </div>
+</main>
+</body>
+</html>
